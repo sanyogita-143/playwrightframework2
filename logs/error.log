@@ -1,0 +1,60 @@
+[2026-08-01 08:13:00] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 08:13:58] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 12:17:07] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 12:17:27] [ERROR] Login failed: Error: locator.waitFor: Target page, context or browser has been closed
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 12:17:27] [ERROR] ❌ TEST FAILED: Valid user can log in with | Error: Error: locator.waitFor: Target page, context or browser has been closed
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 12:17:28] [ERROR] Login failed: Error: locator.waitFor: Target page, context or browser has been closed
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 12:17:28] [ERROR] ❌ TEST FAILED: Valid use can log in | Error: Error: locator.waitFor: Target page, context or browser has been closed
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 19:26:39] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 19:27:10] [ERROR] Login failed: Error: locator.waitFor: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 19:27:10] [ERROR] Login failed: Error: locator.waitFor: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 19:28:55] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 19:29:25] [ERROR] Login failed: Error: locator.waitFor: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 19:29:25] [ERROR] Login failed: Error: locator.waitFor: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 19:31:25] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 19:32:22] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1

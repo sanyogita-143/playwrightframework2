@@ -1,0 +1,423 @@
+[2026-08-01 08:08:30] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 08:08:30] [INFO] STEP 1: Opening Login page
+[2026-08-01 08:08:30] [INFO] STEP 1: Navigating to: /
+[2026-08-01 08:08:31] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 08:08:31] [INFO] Navigation completed to: /
+[2026-08-01 08:08:31] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 08:08:31] [INFO] ========== TEST START: Valid use can log in ==========
+[2026-08-01 08:08:31] [INFO] STEP 1: Starting login validation test
+[2026-08-01 08:08:31] [INFO] STEP 1: Opening Login page
+[2026-08-01 08:08:31] [INFO] STEP 1: Navigating to: /
+[2026-08-01 08:08:31] [INFO] Login page opened successfully
+[2026-08-01 08:08:31] [INFO] STEP 2: Performing login flow
+[2026-08-01 08:08:31] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:08:31] [INFO] Fill action completed successfully
+[2026-08-01 08:08:31] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:08:31] [INFO] Fill action completed successfully
+[2026-08-01 08:08:31] [INFO] STEP 2: Clicking locator
+[2026-08-01 08:08:32] [INFO] Navigation completed to: /
+[2026-08-01 08:08:32] [INFO] Click action completed successfully
+[2026-08-01 08:08:32] [INFO] Login page opened successfully
+[2026-08-01 08:08:32] [INFO] STEP 2: Performing login flow
+[2026-08-01 08:08:32] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:08:32] [INFO] Login submission completed
+[2026-08-01 08:08:32] [INFO] BasePage initialized for page: https://www.saucedemo.com/inventory.html
+[2026-08-01 08:08:32] [INFO] ========== TEST START: Valid user can log in with ==========
+[2026-08-01 08:08:32] [INFO] STEP 1: Adding Sauce Labs Backpack to cart
+[2026-08-01 08:08:32] [INFO] STEP 1: Adding product to cart: Sauce Labs Backpack
+[2026-08-01 08:08:32] [INFO] STEP 2: Clicking locator
+[2026-08-01 08:08:32] [INFO] Click action completed successfully
+[2026-08-01 08:08:32] [INFO] Fill action completed successfully
+[2026-08-01 08:08:32] [INFO] Product added to cart: Sauce Labs Backpack
+[2026-08-01 08:08:32] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:08:32] [INFO] Fill action completed successfully
+[2026-08-01 08:08:32] [INFO] STEP 2: Clicking locator
+[2026-08-01 08:08:32] [INFO] Click action completed successfully
+[2026-08-01 08:08:32] [INFO] Login submission completed
+[2026-08-01 08:08:32] [INFO] STEP 3: Checking whether inventory page is loaded
+[2026-08-01 08:08:32] [INFO] Inventory page loaded status: true
+[2026-08-01 08:08:32] [INFO] STEP 2: Login validation completed successfully
+[2026-08-01 08:08:32] [INFO] ✅ TEST PASSED: Valid use can log in
+[2026-08-01 08:08:37] [INFO] STEP 2: Cart action completed
+[2026-08-01 08:08:37] [INFO] ✅ TEST PASSED: Valid user can log in with
+[2026-08-01 08:13:00] [INFO] ========== TEST START: Failure check ==========
+[2026-08-01 08:13:00] [INFO] STEP 1: Executing failing assertion
+[2026-08-01 08:13:00] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 08:13:03] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 08:13:04] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 08:13:04] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 08:13:04] [INFO] ========== TEST START: Valid use can log in ==========
+[2026-08-01 08:13:04] [INFO] STEP 1: Starting login validation test
+[2026-08-01 08:13:04] [INFO] STEP 1: Opening Login page
+[2026-08-01 08:13:04] [INFO] STEP 1: Navigating to: /
+[2026-08-01 08:13:04] [INFO] STEP 1: Opening Login page
+[2026-08-01 08:13:04] [INFO] STEP 1: Navigating to: /
+[2026-08-01 08:13:04] [INFO] Navigation completed to: /
+[2026-08-01 08:13:04] [INFO] Login page opened successfully
+[2026-08-01 08:13:04] [INFO] STEP 2: Performing login flow
+[2026-08-01 08:13:04] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:13:05] [INFO] Navigation completed to: /
+[2026-08-01 08:13:05] [INFO] Login page opened successfully
+[2026-08-01 08:13:05] [INFO] STEP 2: Performing login flow
+[2026-08-01 08:13:05] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:13:05] [INFO] Fill action completed successfully
+[2026-08-01 08:13:05] [INFO] Fill action completed successfully
+[2026-08-01 08:13:05] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:13:05] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:13:05] [INFO] Fill action completed successfully
+[2026-08-01 08:13:05] [INFO] STEP 2: Clicking locator
+[2026-08-01 08:13:05] [INFO] Fill action completed successfully
+[2026-08-01 08:13:05] [INFO] STEP 2: Clicking locator
+[2026-08-01 08:13:05] [INFO] Click action completed successfully
+[2026-08-01 08:13:05] [INFO] Click action completed successfully
+[2026-08-01 08:13:05] [INFO] Login submission completed
+[2026-08-01 08:13:05] [INFO] STEP 3: Checking whether inventory page is loaded
+[2026-08-01 08:13:05] [INFO] Login submission completed
+[2026-08-01 08:13:05] [INFO] BasePage initialized for page: https://www.saucedemo.com/inventory.html
+[2026-08-01 08:13:05] [INFO] ========== TEST START: Valid user can log in with ==========
+[2026-08-01 08:13:05] [INFO] STEP 1: Adding Sauce Labs Backpack to cart
+[2026-08-01 08:13:05] [INFO] STEP 1: Adding product to cart: Sauce Labs Backpack
+[2026-08-01 08:13:05] [INFO] STEP 2: Clicking locator
+[2026-08-01 08:13:05] [INFO] Inventory page loaded status: true
+[2026-08-01 08:13:06] [INFO] Click action completed successfully
+[2026-08-01 08:13:06] [INFO] Product added to cart: Sauce Labs Backpack
+[2026-08-01 08:13:05] [INFO] STEP 2: Login validation completed successfully
+[2026-08-01 08:13:05] [INFO] ✅ TEST PASSED: Valid use can log in
+[2026-08-01 08:13:11] [INFO] STEP 2: Cart action completed
+[2026-08-01 08:13:11] [INFO] ✅ TEST PASSED: Valid user can log in with
+[2026-08-01 08:13:58] [INFO] ========== TEST START: Failure check ==========
+[2026-08-01 08:13:58] [INFO] STEP 1: Executing failing assertion
+[2026-08-01 08:13:58] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 08:14:01] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 08:14:01] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 08:14:01] [INFO] ========== TEST START: Valid use can log in ==========
+[2026-08-01 08:14:01] [INFO] STEP 1: Starting login validation test
+[2026-08-01 08:14:01] [INFO] STEP 1: Opening Login page
+[2026-08-01 08:14:01] [INFO] STEP 1: Navigating to: /
+[2026-08-01 08:14:02] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 08:14:02] [INFO] STEP 1: Opening Login page
+[2026-08-01 08:14:02] [INFO] STEP 1: Navigating to: /
+[2026-08-01 08:14:02] [INFO] Navigation completed to: /
+[2026-08-01 08:14:02] [INFO] Login page opened successfully
+[2026-08-01 08:14:02] [INFO] STEP 2: Performing login flow
+[2026-08-01 08:14:02] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:14:02] [INFO] Fill action completed successfully
+[2026-08-01 08:14:02] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:14:02] [INFO] Fill action completed successfully
+[2026-08-01 08:14:02] [INFO] STEP 2: Clicking locator
+[2026-08-01 08:14:03] [INFO] Click action completed successfully
+[2026-08-01 08:14:03] [INFO] Login submission completed
+[2026-08-01 08:14:03] [INFO] STEP 3: Checking whether inventory page is loaded
+[2026-08-01 08:14:03] [INFO] Inventory page loaded status: true
+[2026-08-01 08:14:03] [INFO] STEP 2: Login validation completed successfully
+[2026-08-01 08:14:03] [INFO] ✅ TEST PASSED: Valid use can log in
+[2026-08-01 08:14:03] [INFO] Navigation completed to: /
+[2026-08-01 08:14:03] [INFO] Login page opened successfully
+[2026-08-01 08:14:03] [INFO] STEP 2: Performing login flow
+[2026-08-01 08:14:03] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:14:04] [INFO] Fill action completed successfully
+[2026-08-01 08:14:04] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 08:14:04] [INFO] Fill action completed successfully
+[2026-08-01 08:14:04] [INFO] STEP 2: Clicking locator
+[2026-08-01 08:14:04] [INFO] Click action completed successfully
+[2026-08-01 08:14:04] [INFO] Login submission completed
+[2026-08-01 08:14:04] [INFO] BasePage initialized for page: https://www.saucedemo.com/inventory.html
+[2026-08-01 08:14:04] [INFO] ========== TEST START: Valid user can log in with ==========
+[2026-08-01 08:14:04] [INFO] STEP 1: Adding Sauce Labs Backpack to cart
+[2026-08-01 08:14:04] [INFO] STEP 1: Adding product to cart: Sauce Labs Backpack
+[2026-08-01 08:14:04] [INFO] STEP 2: Clicking locator
+[2026-08-01 08:14:04] [INFO] Click action completed successfully
+[2026-08-01 08:14:04] [INFO] Product added to cart: Sauce Labs Backpack
+[2026-08-01 08:14:09] [INFO] STEP 2: Cart action completed
+[2026-08-01 08:14:09] [INFO] ✅ TEST PASSED: Valid user can log in with
+[2026-08-01 12:17:07] [INFO] ========== TEST START: Failure check ==========
+[2026-08-01 12:17:07] [INFO] STEP 1: Executing failing assertion
+[2026-08-01 12:17:07] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 12:17:09] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 12:17:09] [INFO] STEP 1: Opening Login page
+[2026-08-01 12:17:09] [INFO] STEP 1: Navigating to: /
+[2026-08-01 12:17:09] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 12:17:09] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 12:17:09] [INFO] ========== TEST START: Valid use can log in ==========
+[2026-08-01 12:17:09] [INFO] STEP 1: Starting login validation test
+[2026-08-01 12:17:09] [INFO] STEP 1: Opening Login page
+[2026-08-01 12:17:09] [INFO] STEP 1: Navigating to: /
+[2026-08-01 12:17:10] [INFO] Navigation completed to: /
+[2026-08-01 12:17:10] [INFO] Login page opened successfully
+[2026-08-01 12:17:10] [INFO] STEP 2: Performing login flow
+[2026-08-01 12:17:10] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 12:17:10] [INFO] Navigation completed to: /
+[2026-08-01 12:17:10] [INFO] Login page opened successfully
+[2026-08-01 12:17:10] [INFO] STEP 2: Performing login flow
+[2026-08-01 12:17:10] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 12:17:27] [ERROR] Login failed: Error: locator.waitFor: Target page, context or browser has been closed
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 12:17:27] [ERROR] ❌ TEST FAILED: Valid user can log in with | Error: Error: locator.waitFor: Target page, context or browser has been closed
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 12:17:28] [ERROR] Login failed: Error: locator.waitFor: Target page, context or browser has been closed
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 12:17:28] [ERROR] ❌ TEST FAILED: Valid use can log in | Error: Error: locator.waitFor: Target page, context or browser has been closed
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 19:26:39] [INFO] ========== TEST START: Failure check ==========
+[2026-08-01 19:26:39] [INFO] STEP 1: Executing failing assertion
+[2026-08-01 19:26:39] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 19:26:40] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:26:40] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:26:40] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:26:40] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:26:40] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:26:40] [INFO] ========== TEST START: Valid use can log in ==========
+[2026-08-01 19:26:40] [INFO] STEP 1: Starting login validation test
+[2026-08-01 19:26:40] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:26:40] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:26:42] [INFO] Navigation completed to: /
+[2026-08-01 19:26:42] [INFO] Login page opened successfully
+[2026-08-01 19:26:42] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:26:42] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:26:42] [INFO] Navigation completed to: /
+[2026-08-01 19:26:42] [INFO] Login page opened successfully
+[2026-08-01 19:26:42] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:26:42] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:27:10] [ERROR] Login failed: Error: locator.waitFor: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 19:27:10] [ERROR] Login failed: Error: locator.waitFor: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 19:28:55] [INFO] ========== TEST START: Failure check ==========
+[2026-08-01 19:28:55] [INFO] STEP 1: Executing failing assertion
+[2026-08-01 19:28:55] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 19:28:55] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:28:55] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:28:55] [INFO] ========== TEST START: Valid use can log in ==========
+[2026-08-01 19:28:55] [INFO] STEP 1: Starting login validation test
+[2026-08-01 19:28:55] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:28:55] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:28:55] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:28:55] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:28:55] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:28:57] [INFO] Navigation completed to: /
+[2026-08-01 19:28:57] [INFO] Login page opened successfully
+[2026-08-01 19:28:57] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:28:57] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:28:57] [INFO] Navigation completed to: /
+[2026-08-01 19:28:57] [INFO] Login page opened successfully
+[2026-08-01 19:28:57] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:28:57] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:29:25] [ERROR] Login failed: Error: locator.waitFor: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 19:29:25] [ERROR] Login failed: Error: locator.waitFor: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+[2026-08-01 19:31:25] [INFO] ========== TEST START: Failure check ==========
+[2026-08-01 19:31:25] [INFO] STEP 1: Executing failing assertion
+[2026-08-01 19:31:25] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 19:31:25] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:31:25] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:31:25] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:31:25] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:31:25] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:31:25] [INFO] ========== TEST START: Valid use can log in ==========
+[2026-08-01 19:31:25] [INFO] STEP 1: Starting login validation test
+[2026-08-01 19:31:25] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:31:25] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:31:30] [INFO] Navigation completed to: /
+[2026-08-01 19:31:30] [INFO] Login page opened successfully
+[2026-08-01 19:31:30] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:31:30] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:31:30] [INFO] Navigation completed to: /
+[2026-08-01 19:31:30] [INFO] Login page opened successfully
+[2026-08-01 19:31:30] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:31:30] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:31:30] [INFO] Fill action completed successfully
+[2026-08-01 19:31:30] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:31:30] [INFO] Fill action completed successfully
+[2026-08-01 19:31:30] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:31:30] [INFO] Fill action completed successfully
+[2026-08-01 19:31:30] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:31:30] [INFO] Fill action completed successfully
+[2026-08-01 19:31:30] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:31:30] [INFO] Click action completed successfully
+[2026-08-01 19:31:30] [INFO] Click action completed successfully
+[2026-08-01 19:31:30] [INFO] Login submission completed
+[2026-08-01 19:31:30] [INFO] STEP 3: Checking whether inventory page is loaded
+[2026-08-01 19:31:30] [INFO] Login submission completed
+[2026-08-01 19:31:30] [INFO] BasePage initialized for page: https://www.saucedemo.com/inventory.html
+[2026-08-01 19:31:30] [INFO] ========== TEST START: Valid user can log in with ==========
+[2026-08-01 19:31:30] [INFO] STEP 1: Adding Sauce Labs Backpack to cart
+[2026-08-01 19:31:30] [INFO] STEP 1: Adding product to cart: Sauce Labs Backpack
+[2026-08-01 19:31:30] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:31:30] [INFO] Inventory page loaded status: true
+[2026-08-01 19:31:30] [INFO] STEP 2: Login validation completed successfully
+[2026-08-01 19:31:30] [INFO] ✅ TEST PASSED: Valid use can log in
+[2026-08-01 19:31:30] [INFO] Click action completed successfully
+[2026-08-01 19:31:30] [INFO] Product added to cart: Sauce Labs Backpack
+[2026-08-01 19:31:35] [INFO] STEP 2: Cart action completed
+[2026-08-01 19:31:35] [INFO] ✅ TEST PASSED: Valid user can log in with
+[2026-08-01 19:32:22] [INFO] ========== TEST START: Failure check ==========
+[2026-08-01 19:32:22] [INFO] STEP 1: Executing failing assertion
+[2026-08-01 19:32:22] [ERROR] ❌ TEST FAILED: Failure Check | Error: Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 2
+Received: 1
+[2026-08-01 19:32:23] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:32:23] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:32:23] [INFO] ========== TEST START: Valid use can log in ==========
+[2026-08-01 19:32:23] [INFO] STEP 1: Starting login validation test
+[2026-08-01 19:32:23] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:32:23] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:32:24] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:32:24] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:32:24] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:32:24] [INFO] Navigation completed to: /
+[2026-08-01 19:32:24] [INFO] Login page opened successfully
+[2026-08-01 19:32:24] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:32:24] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:32:24] [INFO] Fill action completed successfully
+[2026-08-01 19:32:24] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:32:24] [INFO] Fill action completed successfully
+[2026-08-01 19:32:24] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:32:24] [INFO] Navigation completed to: /
+[2026-08-01 19:32:24] [INFO] Login page opened successfully
+[2026-08-01 19:32:24] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:32:24] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:32:24] [INFO] Click action completed successfully
+[2026-08-01 19:32:24] [INFO] Login submission completed
+[2026-08-01 19:32:24] [INFO] STEP 3: Checking whether inventory page is loaded
+[2026-08-01 19:32:24] [INFO] Inventory page loaded status: true
+[2026-08-01 19:32:24] [INFO] Fill action completed successfully
+[2026-08-01 19:32:24] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:32:24] [INFO] STEP 2: Login validation completed successfully
+[2026-08-01 19:32:24] [INFO] ✅ TEST PASSED: Valid use can log in
+[2026-08-01 19:32:24] [INFO] Fill action completed successfully
+[2026-08-01 19:32:24] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:32:25] [INFO] Click action completed successfully
+[2026-08-01 19:32:25] [INFO] Login submission completed
+[2026-08-01 19:32:25] [INFO] BasePage initialized for page: https://www.saucedemo.com/inventory.html
+[2026-08-01 19:32:25] [INFO] ========== TEST START: Valid user can log in with ==========
+[2026-08-01 19:32:25] [INFO] STEP 1: Adding Sauce Labs Backpack to cart
+[2026-08-01 19:32:25] [INFO] STEP 1: Adding product to cart: Sauce Labs Backpack
+[2026-08-01 19:32:25] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:32:25] [INFO] Click action completed successfully
+[2026-08-01 19:32:25] [INFO] Product added to cart: Sauce Labs Backpack
+[2026-08-01 19:32:30] [INFO] STEP 2: Cart action completed
+[2026-08-01 19:32:30] [INFO] ✅ TEST PASSED: Valid user can log in with
+[2026-08-01 19:34:55] [INFO] ========== TEST START: Failure check ==========
+[2026-08-01 19:34:55] [INFO] STEP 1: Executing failing assertion
+[2026-08-01 19:34:56] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:34:56] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:34:56] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:34:56] [INFO] ========== TEST START: Valid use can log in ==========
+[2026-08-01 19:34:56] [INFO] STEP 1: Starting login validation test
+[2026-08-01 19:34:56] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:34:56] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:34:56] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:34:56] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:34:57] [INFO] Navigation completed to: /
+[2026-08-01 19:34:57] [INFO] Login page opened successfully
+[2026-08-01 19:34:57] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:34:57] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:34:57] [INFO] Navigation completed to: /
+[2026-08-01 19:34:57] [INFO] Login page opened successfully
+[2026-08-01 19:34:57] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:34:57] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:34:57] [INFO] Fill action completed successfully
+[2026-08-01 19:34:57] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:34:57] [INFO] Fill action completed successfully
+[2026-08-01 19:34:57] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:34:57] [INFO] Fill action completed successfully
+[2026-08-01 19:34:57] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:34:57] [INFO] Fill action completed successfully
+[2026-08-01 19:34:57] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:34:57] [INFO] Click action completed successfully
+[2026-08-01 19:34:57] [INFO] Login submission completed
+[2026-08-01 19:34:57] [INFO] BasePage initialized for page: https://www.saucedemo.com/inventory.html
+[2026-08-01 19:34:57] [INFO] ========== TEST START: Valid user can log in with ==========
+[2026-08-01 19:34:57] [INFO] STEP 1: Adding Sauce Labs Backpack to cart
+[2026-08-01 19:34:57] [INFO] STEP 1: Adding product to cart: Sauce Labs Backpack
+[2026-08-01 19:34:57] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:34:57] [INFO] Click action completed successfully
+[2026-08-01 19:34:57] [INFO] Login submission completed
+[2026-08-01 19:34:57] [INFO] STEP 3: Checking whether inventory page is loaded
+[2026-08-01 19:34:57] [INFO] Inventory page loaded status: true
+[2026-08-01 19:34:57] [INFO] Click action completed successfully
+[2026-08-01 19:34:57] [INFO] Product added to cart: Sauce Labs Backpack
+[2026-08-01 19:34:57] [INFO] STEP 2: Login validation completed successfully
+[2026-08-01 19:34:57] [INFO] ✅ TEST PASSED: Valid use can log in
+[2026-08-01 19:35:02] [INFO] STEP 2: Cart action completed
+[2026-08-01 19:35:02] [INFO] ✅ TEST PASSED: Valid user can log in with
+[2026-08-01 19:44:09] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:44:09] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:44:09] [INFO] ========== TEST START: Valid use can log in ==========
+[2026-08-01 19:44:09] [INFO] STEP 1: Starting login validation test
+[2026-08-01 19:44:09] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:44:09] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:44:10] [INFO] Navigation completed to: /
+[2026-08-01 19:44:10] [INFO] Login page opened successfully
+[2026-08-01 19:44:10] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:44:10] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:44:10] [INFO] Fill action completed successfully
+[2026-08-01 19:44:10] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:44:10] [INFO] Fill action completed successfully
+[2026-08-01 19:44:10] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:44:10] [INFO] Click action completed successfully
+[2026-08-01 19:44:10] [INFO] Login submission completed
+[2026-08-01 19:44:10] [INFO] STEP 3: Checking whether inventory page is loaded
+[2026-08-01 19:44:10] [INFO] Inventory page loaded status: true
+[2026-08-01 19:44:10] [INFO] STEP 2: Login validation completed successfully
+[2026-08-01 19:44:10] [INFO] ✅ TEST PASSED: Valid use can log in
+[2026-08-01 19:44:11] [INFO] BasePage initialized for page: about:blank
+[2026-08-01 19:44:11] [INFO] STEP 1: Opening Login page
+[2026-08-01 19:44:11] [INFO] STEP 1: Navigating to: /
+[2026-08-01 19:44:11] [INFO] Navigation completed to: /
+[2026-08-01 19:44:11] [INFO] Login page opened successfully
+[2026-08-01 19:44:11] [INFO] STEP 2: Performing login flow
+[2026-08-01 19:44:11] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:44:11] [INFO] Fill action completed successfully
+[2026-08-01 19:44:11] [INFO] STEP 3: Filling locator with provided text
+[2026-08-01 19:44:11] [INFO] Fill action completed successfully
+[2026-08-01 19:44:11] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:44:11] [INFO] Click action completed successfully
+[2026-08-01 19:44:11] [INFO] Login submission completed
+[2026-08-01 19:44:11] [INFO] BasePage initialized for page: https://www.saucedemo.com/inventory.html
+[2026-08-01 19:44:11] [INFO] ========== TEST START: Valid user can log in with ==========
+[2026-08-01 19:44:11] [INFO] STEP 1: Adding Sauce Labs Backpack to cart
+[2026-08-01 19:44:11] [INFO] STEP 1: Adding product to cart: Sauce Labs Backpack
+[2026-08-01 19:44:11] [INFO] STEP 2: Clicking locator
+[2026-08-01 19:44:11] [INFO] Click action completed successfully
+[2026-08-01 19:44:11] [INFO] Product added to cart: Sauce Labs Backpack
+[2026-08-01 19:44:16] [INFO] STEP 2: Cart action completed
+[2026-08-01 19:44:16] [INFO] ✅ TEST PASSED: Valid user can log in with
+[2026-08-01 19:44:16] [INFO] ========== TEST START: Failure check ==========
+[2026-08-01 19:44:16] [INFO] STEP 1: Executing failing assertion
